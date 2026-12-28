@@ -101,13 +101,13 @@ _quick_settings_audio_panel_ver=108
 _gtk4_ding_ver=100.34
 
 source=(
-    "gsconnect.zip::https://extensions.gnome.org/extension-data/gsconnectandyholmes.github.io.v${_gsconnect_ver}.shell-extension.zip"
-    "rounded-window-corners.zip::https://extensions.gnome.org/extension-data/rounded-window-cornersfxgn.v${_rwc_ver}.shell-extension.zip"
-    "arch-update.zip::https://extensions.gnome.org/extension-data/arch-updateRaphaelRochet.v${_arch_update_ver}.shell-extension.zip"
-    "blur-my-shell.zip::https://extensions.gnome.org/extension-data/blur-my-shellaunetx.v${_blur_my_shell_ver}.shell-extension.zip"
-    "dash-to-dock.zip::https://extensions.gnome.org/extension-data/dash-to-dockmicxgx.gmail.com.v${_dash_to_dock_ver}.shell-extension.zip"
-    "quick-settings-audio-panel.zip::https://extensions.gnome.org/extension-data/quick-settings-audio-panelrayzeq.github.io.v${_quick_settings_audio_panel_ver}.shell-extension.zip"
-    "gtk4-ding.zip::https://extensions.gnome.org/extension-data/gtk4-dingsmedius.gitlab.com.v${_gtk4_ding_ver}.shell-extension.zip"
+    'gsconnect.zip'
+    'rounded-window-corners.zip'
+    'arch-update.zip'
+    'blur-my-shell.zip'
+    'dash-to-dock.zip'
+    'quick-settings-audio-panel.zip'
+    'gtk4-ding.zip'
 )
 
 noextract=(
@@ -121,15 +121,13 @@ noextract=(
 )
 
 # Replace these placeholders using updpkgsums before building.
-sha256sums=(
-    'SKIP'
-    'SKIP'
-    'SKIP'
-    'SKIP'
-    'SKIP'
-    'SKIP'
-    'SKIP'
-)
+sha256sums=('30293c8d4fa2a3193e777202759ffa95888dfc4fc32202a7896e19ac9b12268d'
+            '5c9e7b1b3def34c7fabb2054bb128a65394017eadd902f1606b0aedd506d8c2f'
+            '14a9f1899a671f08fd7acf00131465be7b5ca49c6514bbd425e87d4ab35ac5a7'
+            'd59eddfe41c3e9c4ef770a93299066a2e92ee65d81415eae069ba5633a0caf0a'
+            '570c4f6ffffee71c13c6f97bc3beddf0f0edc3d0cef01dbc79473ffa3b2c92fb'
+            '13e96e3deb4ae6e4616e7644f7448968358fafb27e14313ef9a068f5da2210d1'
+            '8bc2135de485a4716551203221808fe0db965757038f65834f7540b2e802556a')
 
 package() {
     cd "$startdir"
